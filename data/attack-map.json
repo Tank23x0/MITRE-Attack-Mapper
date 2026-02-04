@@ -1,0 +1,78 @@
+{
+  "source": {
+    "name": "MITRE ATT&CK",
+    "url": "https://attack.mitre.org/matrices/enterprise/"
+  },
+  "tactics": [
+    {
+      "id": "TA0043",
+      "name": "Reconnaissance",
+      "keywords": ["recon", "scan", "scanner", "whois", "osint", "sweep", "footprint", "enumerate", "profiling"]
+    },
+    {
+      "id": "TA0042",
+      "name": "Resource Development",
+      "keywords": ["domain", "hosting", "infrastructure", "staging", "register", "acquire", "vpn", "proxy", "spoof"]
+    },
+    {
+      "id": "TA0001",
+      "name": "Initial Access",
+      "keywords": ["phish", "spearphish", "exploit", "drive-by", "watering", "credential", "supply", "malvertising", "attach"]
+    },
+    {
+      "id": "TA0002",
+      "name": "Execution",
+      "keywords": ["execute", "run", "powershell", "cmd", "macro", "script", "shell", "wmi", "scheduled"]
+    },
+    {
+      "id": "TA0003",
+      "name": "Persistence",
+      "keywords": ["persist", "startup", "service", "autorun", "registry", "cron", "launch", "boot", "implant"]
+    },
+    {
+      "id": "TA0004",
+      "name": "Privilege Escalation",
+      "keywords": ["privesc", "elevate", "sudo", "token", "uac", "exploit", "credential", "root", "admin"]
+    },
+    {
+      "id": "TA0005",
+      "name": "Defense Evasion",
+      "keywords": ["obfuscate", "bypass", "evade", "tamper", "disable", "delete", "clear", "hide", "masquerade"]
+    },
+    {
+      "id": "TA0006",
+      "name": "Credential Access",
+      "keywords": ["hash", "password", "dump", "credential", "keylog", "vault", "lsass", "kerberoast", "mimikatz"]
+    },
+    {
+      "id": "TA0007",
+      "name": "Discovery",
+      "keywords": ["discover", "enumerate", "list", "whoami", "net", "ipconfig", "query", "scan", "inventory"]
+    },
+    {
+      "id": "TA0008",
+      "name": "Lateral Movement",
+      "keywords": ["lateral", "psexec", "remote", "rdp", "smb", "pass-the-hash", "winrm", "ssh", "pivot"]
+    },
+    {
+      "id": "TA0009",
+      "name": "Collection",
+      "keywords": ["collect", "screenshot", "clipboard", "archive", "exfil", "stage", "email", "document", "capture"]
+    },
+    {
+      "id": "TA0011",
+      "name": "Command and Control",
+      "keywords": ["c2", "command", "control", "beacon", "callback", "dns", "http", "https", "tunnel"]
+    },
+    {
+      "id": "TA0010",
+      "name": "Exfiltration",
+      "keywords": ["exfil", "upload", "transfer", "steal", "leak", "rclone", "ftp", "sftp", "dropbox"]
+    },
+    {
+      "id": "TA0040",
+      "name": "Impact",
+      "keywords": ["encrypt", "ransom", "wipe", "destroy", "sabotage", "deface", "disrupt", "shutdown", "denial"]
+    }
+  ]
+}
